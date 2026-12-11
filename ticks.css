@@ -1,0 +1,18 @@
+/* WhatsApp draws a tick as <span aria-label=" Entregado "><svg><title>…</title><path d="…">.
+   The span has no data attribute, so a double tick is found by its icon path or, in a
+   chat bubble, by its status label.
+   A read tick has x1rv0e52 (color: var(--icon-ack)): on the span in a chat bubble,
+   on the span's parent in the chat list. Bubble labels back the class up. */
+span:is(
+  :has(> svg > path[d^="M14.73 6.01a1 1 0 0 1 1.41-.15"]),
+  [aria-label=" Entregado "], [aria-label=" Delivered "]
+):not(.x1rv0e52, .x1rv0e52 > *, [aria-label=" Leído "], [aria-label=" Read "]) > svg {
+  /* Two bars in the tick's own grey: an "=" in place of the hidden double tick. */
+  background:
+    linear-gradient(currentColor 0 0) 50% calc(50% - 3px) / 75% 2px no-repeat,
+    linear-gradient(currentColor 0 0) 50% calc(50% + 3px) / 75% 2px no-repeat !important;
+
+  & > path {
+    visibility: hidden !important;
+  }
+}

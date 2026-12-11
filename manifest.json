@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Unread Tick Highlighter",
+  "name": "Accessible WhatsAppWeb",
   "version": "1.0",
   "description": "Shows the grey double tick of unread messages on WhatsApp Web as an \"=\" sign, so read and unread differ by shape.",
   "browser_specific_settings": {

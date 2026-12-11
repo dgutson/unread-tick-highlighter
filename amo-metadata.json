@@ -1,0 +1,13 @@
+{
+  "name": { "en-US": "Accessible WhatsAppWeb" },
+  "summary": {
+    "en-US": "For colorblind users: shows the grey double tick of WhatsApp Web (delivered, not read) as an \"=\" sign, so read and unread messages differ by shape, not only by color."
+  },
+  "description": {
+    "en-US": "WhatsApp Web shows whether a message was read only by color: a grey double tick means delivered, a blue double tick means read. Many colorblind people cannot tell these two apart.\n\nThis add-on replaces the grey double tick with an \"=\" sign in the same grey. Read messages keep the blue double tick, so read and unread differ by shape. The single tick (sent) and the clock (pending) stay as they are. It works in chats and in the chat list.\n\nThe add-on is one CSS file. It runs no script, reads no data and sends nothing.\n\nNot affiliated with, endorsed by or sponsored by WhatsApp or Meta."
+  },
+  "categories": ["social-communication"],
+  "homepage": { "en-US": "https://github.com/dgutson/unread-tick-highlighter" },
+  "support_url": { "en-US": "https://github.com/dgutson/unread-tick-highlighter/issues" },
+  "version": { "license": "MIT" }
+}

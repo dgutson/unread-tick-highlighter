@@ -1,4 +1,4 @@
-# Unread Tick Highlighter
+# Accessible WhatsAppWeb
 
 A Firefox add-on for WhatsApp Web. It replaces the grey double tick of your
 messages that are delivered but not read yet with an `=` sign, in the same grey.
@@ -69,3 +69,7 @@ automatic and does not publish the add-on.
 
 `test/fixture.html` builds WhatsApp's tick markup and applies `ticks.css`. Open
 it in Firefox. Each row says PASS or FAIL, and the top line gives the total.
+
+## License
+
+MIT. Not affiliated with, endorsed by or sponsored by WhatsApp or Meta.
